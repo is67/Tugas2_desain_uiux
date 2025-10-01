@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pembayaran</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+  <header>
+    <h1>Pembayaran</h1>
+    <nav>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="pesanan.html">Pesanan</a>
+      <a href="profil.html">Profil</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="payment-summary">
+      <h2>Ringkasan Pesanan</h2>
+      <p><strong>Lapangan:</strong> Futsal Indoor</p>
+      <p><strong>Tanggal:</strong> 5 Oktober 2025</p>
+      <p><strong>Waktu:</strong> 19:00 - 21:00</p>
+      <p><strong>Total:</strong> Rp 150.000</p>
+    </section>
+
+    <section class="payment-method">
+      <h2>Pilih Metode Pembayaran</h2>
+      <form>
+        <label>
+          <input type="radio" name="payment" value="transfer" checked>
+          Transfer Bank
+        </label><br>
+        <label>
+          <input type="radio" name="payment" value="ewallet">
+          E-Wallet (Dana, OVO, Gopay)
+        </label><br>
+        <label>
+          <input type="radio" name="payment" value="cod">
+          Bayar di Tempat
+        </label>
+      </form>
+    </section>
+
+    <button class="btn-primary">Konfirmasi Pembayaran</button>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Reservasi Lapangan</p>
+  </footer>
+</body>
+
+</html>

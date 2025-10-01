@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daftar Pesanan</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+  <header>
+    <h1>Daftar Pesanan</h1>
+    <nav>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="layanan.html">Layanan</a>
+      <a href="profil.html">Profil</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Daftar Pesanan -->
+    <section class="order-list">
+      <h2>Pesanan Lapangan</h2>
+      <table border="1" cellpadding="10" cellspacing="0">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Nama Pemesan</th>
+            <th>Lapangan</th>
+            <th>Tanggal</th>
+            <th>Jam</th>
+            <th>Status</th>
+            <th>Aksi</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>001</td>
+            <td>Andi</td>
+            <td>Futsal</td>
+            <td>2025-10-02</td>
+            <td>18:00 - 19:00</td>
+            <td><span style="color: green;">Aktif</span></td>
+            <td>
+              <button>Selesai</button>
+              <button>Batal</button>
+            </td>
+          </tr>
+          <tr>
+            <td>002</td>
+            <td>Budi</td>
+            <td>Badminton</td>
+            <td>2025-10-03</td>
+            <td>09:00 - 10:00</td>
+            <td><span style="color: orange;">Pending</span></td>
+            <td>
+              <button>Setujui</button>
+              <button>Batal</button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Form Tambah Pesanan -->
+    <section class="add-order">
+      <h2>Tambah Pesanan Baru</h2>
+      <form>
+        <label>Nama Pemesan</label><br>
+        <input type="text" placeholder="Nama lengkap"><br><br>
+
+        <label>Pilih Lapangan</label><br>
+        <select>
+          <option value="futsal">Lapangan Futsal</option>
+          <option value="badminton">Lapangan Badminton</option>
+          <option value="voly">Lapangan Voly</option>
+        </select><br><br>
+
+        <label>Tanggal</label><br>
+        <input type="date"><br><br>
+
+        <label>Jam</label><br>
+        <input type="time"> - <input type="time"><br><br>
+
+        <button type="submit">Tambah Pesanan</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Reservasi Lapangan</p>
+  </footer>
+</body>
+
+</html>

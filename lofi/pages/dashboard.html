@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <h1 class="logo">Reservasi Lapangan</h1>
+    <nav>
+      <ul>
+        <li><a href="dashboard.html" class="active">Dashboard</a></li>
+        <li><a href="pesanan.html">Pesanan</a></li>
+        <li><a href="layanan.html">Layanan</a></li>
+        <li><a href="pembayaran.html">Pembayaran</a></li>
+        <li><a href="pengguna.html">Pengguna</a></li>
+        <li><a href="profil.html">Profil</a></li>
+        <li><a href="login.html">Logout</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Konten Utama -->
+  <main class="container">
+    <section class="welcome">
+      <h2>Selamat Datang di Dashboard</h2>
+      <p>Kelola semua aktivitas reservasi lapangan futsal, badminton, dan voli dengan mudah.</p>
+    </section>
+
+    <section class="stats">
+      <div class="card">
+        <h3>Total Pesanan</h3>
+        <p>25</p>
+      </div>
+      <div class="card">
+        <h3>Lapangan Tersedia</h3>
+        <p>7</p>
+      </div>
+      <div class="card">
+        <h3>Pembatalan</h3>
+        <p>2</p>
+      </div>
+    </section>
+
+    <section class="recent">
+      <h3>Pesanan Terbaru</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Nama</th>
+            <th>Lapangan</th>
+            <th>Tanggal</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Budi Santoso</td>
+            <td>Futsal</td>
+            <td>01/10/2025</td>
+            <td>Aktif</td>
+          </tr>
+          <tr>
+            <td>Siti Aminah</td>
+            <td>Badminton</td>
+            <td>30/09/2025</td>
+            <td>Selesai</td>
+          </tr>
+          <tr>
+            <td>Andi Wijaya</td>
+            <td>Voli</td>
+            <td>29/09/2025</td>
+            <td>Dibatalkan</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Reservasi Lapangan. All rights reserved.</p>
+  </footer>
+
+  <script src="../js/script.js"></script>
+</body>
+
+</html>
